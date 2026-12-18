@@ -16,10 +16,11 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - name: Accept SDK licenses
-        run: yes | sdkmanager --licenses
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
+
+      - name: Accept SDK licenses
+        run: yes | sdkmanager --licenses
 
       - name: Install Gradle
         uses: gradle/actions/setup-gradle@v4
